@@ -1,0 +1,5 @@
+name: alician_helper
+desc: 爱丽丝语词典助手，支持查词、中文反查、歌词例句和 LLM 只读 SQL 查询
+version: v0.1.0
+author: Loraen_Konpeki
+repo: https://github.com/LoraenKonpeki/astrbot_plugin_alician_helper
